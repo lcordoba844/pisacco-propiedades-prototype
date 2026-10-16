@@ -1,9 +1,9 @@
 {
-  "name": "template-react",
+  "name": "real-estate-pp",
   "private": true,
   "version": "0.0.0",
   "type": "module",
-  "homepage": "https://github.com/lcordoba844/react-template-project-rs/",
+  "homepage": "https://github.com/lcordoba844/pisacco-propiedades-prototype/",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",
