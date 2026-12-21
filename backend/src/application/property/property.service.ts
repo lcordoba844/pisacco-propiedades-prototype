@@ -169,7 +169,6 @@ export class PropertyService {
       ciudad: propertyData.ciudad,
       provincia: propertyData.provincia,
     });
-
     return coordinates || {};
   }
 
